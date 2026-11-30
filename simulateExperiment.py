@@ -25,7 +25,7 @@ mean_individaul_score = 5.32
 first_quartile_individual = 4.68
 third_quartile_individual = 6.00
 
-mean_total_score = mean_individaul_score * 12 # Appox 63.24
+mean_total_score = mean_individaul_score * 12 # Appox 63.84
 first_quartile_total = first_quartile_individual * 12 # Appox 56.16
 third_quartile_total = third_quartile_individual * 12 # Aprox 72
 
@@ -130,6 +130,7 @@ for res in full_res: # Gets each individual results
 
 # Calculate desire total values
 tot_mean_score = sum(mean_scores) / epochs # Mean of all the mean scores
+tot_mean_number_ussable_score = sum(usable_scores) / epoch # Mean Number of total ussable 
 tot_ussable_score = sum(usable_scores) # The total number of ussable scores
 tot_percentage_of_usable = sum(percentage_of_usable_scores)/ epochs # The percentage of ussable scores 
 tot_participants = epochs * number_of_participants # Total number of participants
@@ -137,6 +138,7 @@ tot_participants = epochs * number_of_participants # Total number of participant
 
 # Print Desired results
 print("Total Mean Scores: ", tot_mean_score)
+print("Total Mean number of usable Scroers: ", tot_mean_number_ussable_score)
 print("Total Ussable Scores: ", tot_ussable_score, "/", tot_participants) 
 print("Total Percentage of usable scores vs total scores: ", tot_percentage_of_usable)
 
