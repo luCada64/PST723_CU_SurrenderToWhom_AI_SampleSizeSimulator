@@ -130,7 +130,7 @@ for res in full_res: # Gets each individual results
 
 # Calculate desire total values
 tot_mean_score = sum(mean_scores) / epochs # Mean of all the mean scores
-tot_mean_number_ussable_score = sum(usable_scores) / epoch # Mean Number of total ussable 
+tot_mean_number_ussable_score = sum(usable_scores) / epochs # Mean Number of total ussable 
 tot_ussable_score = sum(usable_scores) # The total number of ussable scores
 tot_percentage_of_usable = sum(percentage_of_usable_scores)/ epochs # The percentage of ussable scores 
 tot_participants = epochs * number_of_participants # Total number of participants
