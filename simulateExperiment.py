@@ -18,7 +18,7 @@ rng = np.random.default_rng(seed=1883)
 
 # Number of times the experiencent is repeated and the number of particiaants each experiment has 
 epochs = 1000000
-number_of_participants = 132 
+number_of_participants = 214
 
 # Calculated from approx value on Schawarz et al 2024 Figure 1
 mean_individaul_score = 5.32 
